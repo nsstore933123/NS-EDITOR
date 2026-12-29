@@ -1,0 +1,6 @@
+{
+  "name": "NS EDITOR",
+  "description": "All-in-One Image & PDF Editor. Convert, merge, preview, compress, resize, crop, rotate, and adjust images and PDFs directly in your browser with complete privacy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
